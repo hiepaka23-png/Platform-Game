@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Platform Game - Parkour Game</title>
+    <!-- Liên kết đến file CSS bên ngoài -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Lớp hiệu ứng tuyết rơi full màn hình -->
+    <div id="snow-layer"></div>
+
+    <div class="game-container">
+        <h2>Funny Animal Adventure</h2>
+
+        <div class="hud">
+            <div id="level-info">Đang tải...</div>
+            <div id="powerup-msg"></div>
+            <div id="coin-counter">🪙 0 / 0</div>
+        </div>
+
+        <div id="game">
+            <div id="world-layer" style="position: relative; z-index: 3;"></div>
+
+            <!-- Menu game -->
+            <div id="menu-overlay">
+                <div id="main-menu">
+                    <h1>Parkour Time!</h1>
+                    <button class="menu-btn" id="btn-open-char" style="margin-bottom: 8px;">👤 Chọn Nhân Vật</button>
+                    <br>
+                    <button class="menu-btn" id="btn-start">▶ BẮT ĐẦU</button>
+                    <button class="menu-btn secondary" id="btn-continue" style="display:none;">▶ TIẾP TỤC</button>
+                    <div class="menu-hint">Chúc bạn chơi game vui vẻ!</div>
+                    <div id="level-grid" style="margin-top: 8px;"></div>
+                </div>
+
+                <div id="char-select-screen">
+                    <div id="char-prompt-text">Bạn là con...</div>
+                    <div class="char-grid">
+                        <button class="char-option-btn" data-char="cow" data-name="con bò">🐮 Con Bò</button>
+                        <button class="char-option-btn" data-char="pig" data-name="con heo">🐷 Con Heo</button>
+                        <button class="char-option-btn" data-char="chicken" data-name="con gà">🐔 Con Gà</button>
+                        <button class="char-option-btn" data-char="wolf" data-name="con sói">🐺 Con Sói</button>
+                        <button class="char-option-btn" data-char="dragon" data-name="con rồng">🐉 Con Rồng</button>
+                        <button class="char-option-btn" data-char="robot" data-name="robot">🤖 Robot</button>
+                    </div>
+                    <button class="menu-btn secondary" id="btn-back-menu"
+                        style="margin-top: 10px; padding: 6px 16px; font-size: 0.9em;">⬅ Quay Lại</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            Nhấn <kbd>←</kbd> <kbd>→</kbd> để di chuyển | Nhấn <kbd>↑</kbd> 2 lần để <b>Double Jump</b> | Nhấn
+            <kbd>Esc</kbd> để vào Menu
+            <br>
+            <i>Mẹo nhỏ: Có thể bạn chưa biết...!</i>
+        </div>
+    </div>
+
+    <!-- Liên kết đến file JavaScript bên ngoài -->
+    <script src="script.js"></script>
+</body>
+
+</html>
